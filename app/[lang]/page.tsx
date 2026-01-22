@@ -1,5 +1,4 @@
 
-import Link from "next/link";
 import { getTranslations } from 'next-intl/server';
 import Lang from "@/components/layout/Lang";
 
@@ -50,7 +49,7 @@ export default async function LoginPage() {
                 <input
                   type="text"
                   placeholder={t_first("inp1")}
-                  className="w-full border border-black rounded-md py-3 px-4 ps-12 focus:outline-none placeholder:text-start"
+                  className="w-full border border-black rounded-md py-1 px-4 ps-12 focus:outline-none placeholder:text-start"
                 />
                 <span className="absolute top-1/2 -translate-y-1/2 start-4  text-acent2">
                   👤
@@ -66,7 +65,7 @@ export default async function LoginPage() {
                 <input
                   type="password"
                   placeholder={t_first("inp2")}
-                  className="w-full border border-black rounded-md py-3 px-4 ps-12 focus:outline-none placeholder:text-start "
+                  className="w-full border border-black rounded-md py-1 px-4 ps-12 focus:outline-none placeholder:text-start "
                 />
                 <span className="absolute top-1/2 -translate-y-1/2 start-4 text-acent2">
                   🔒
@@ -74,17 +73,17 @@ export default async function LoginPage() {
               </div>
             </div>
 
-            <button className="w-full bg-acent2 hover:bg-acent text-white font-semibold py-3 rounded-md transition mb-4">
+            <button className="w-full bg-acent2 hover:bg-acent text-white font-semibold py-2 rounded-md transition mb-4">
               {t_first("submit")}
             </button>
 
-            <button className="border border-acent2 text-acent2 px-6 py-2 rounded-md text-sm hover:bg-blue-50 transition text-start">
+            <button className="text-acent2 px-6 py-2 rounded-md text-sm hover:underline transition text-start">
               {t_first("foget")}
             </button>
           </div>
           
           {/* Left Card – National Access */}
-          <div className="border-2 border-acent rounded-xl shadow-lg bg-white p-10 text-center">
+          <div className="border-2 border-acent rounded-xl shadow-lg bg-white p-10 text-center w-[50%] md:w-[80%] mx-auto">
             <h2 className="text-3xl md:text-2xl font-bold text-acent mb-6">
               {t_sec("title")}
             </h2>
@@ -94,21 +93,21 @@ export default async function LoginPage() {
             </p>
 
             <div className="flex justify-center mb-6">
-              <img src="/a.png" alt="NIC" className="h-12" />
+              <img src="./nic.png" alt="NIC" className="h-12" />
             </div>
 
             <div className="relative mb-5">
               <input
                 type="text"
                 placeholder={t_sec("inp1")}
-                className="w-full border border-black rounded-lg py-3 px-4 ps-12 focus:outline-none"
+                className="w-full border border-black rounded-lg py-1 px-4 ps-12 focus:outline-none"
               />
               <span className="absolute top-1/2 -translate-y-1/2 start-4 text-acent2">
                 👤
               </span>
             </div>
 
-            <button className="w-full bg-acent2 hover:bg-acent text-white font-semibold py-3 rounded-lg transition">
+            <button className="w-full bg-acent2 hover:bg-acent text-white font-semibold py-2 rounded-lg transition">
               {t_sec("submit")}
             </button>
 
